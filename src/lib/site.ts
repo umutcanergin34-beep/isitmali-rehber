@@ -1,7 +1,7 @@
 // Sitenin tek ayar dosyası.
 export const SITE_ADI = 'Isıtmalı Rehber';
 export const SITE_SLOGAN = 'Isıtmalı tütün cihazları için bağımsız teknik rehber';
-export const SITE_URL = 'https://isitmalihber.com';
+export const SITE_URL = 'https://illumaistanbulshopping.com';
 // false iken tüm sayfalar noindex, robots.txt her şeyi kapatır: alan adı ve avukat onayı gelmeden Google'a açılmaz.
 export const YAYINDA = true;
 // Editör: gerçek kişi, gerçek adıyla. Boşken yazar olarak site gösterilir.
